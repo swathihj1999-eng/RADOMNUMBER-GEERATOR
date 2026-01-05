@@ -1,0 +1,23 @@
+.random-container {
+  text-align: center;
+  margin-top: 80px;
+  font-family: Arial, sans-serif;
+}
+
+.number {
+  font-size: 48px;
+  margin: 20px 0;
+  color: #333;
+}
+
+.placeholder {
+  font-size: 18px;
+  color: gray;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
